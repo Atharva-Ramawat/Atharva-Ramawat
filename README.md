@@ -40,20 +40,6 @@
 
 ---
 
-<div align="center">
-
-# BADGES
-
-<a href="https://cloud.layer5.io/user/ffd27cdd-656e-4352-8e1a-a7d8a8a3a117?tab=badges&badge=first-design" alt="First Design">
-  <img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="First Design" />
-</a>
-<br />
-
-
-</div>
-
----
-
 # ABOUT ME
 
 Hi, I'm **Atharva Ramawat**, a final-year B.Tech Computer Science student at Shri Ramdeobaba College of Engineering and Management (RCOEM), Nagpur.

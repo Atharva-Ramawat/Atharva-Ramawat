@@ -1,3 +1,4 @@
+@@ -1,158 +1,158 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0077B5&height=250&section=header&text=Atharva%20Ramawat&fontSize=50&fontColor=ffffff&desc=Automating%20Infrastructure%20%7C%20Building%20AI&descSize=20&descColor=ffffff&animation=twinkling" width="100%" />
@@ -13,6 +14,7 @@
 
 <br>
 
+<img src="https://komarev.com/ghpvc/?username=Atharva-Ramawat&label=visitors&color=0e75b6&style=flat" alt="visitors" />
 
 
 <br><br>
@@ -38,6 +40,7 @@
 
 1. Clarified execution environment context between process isolation paths and Docker/Podman volume mounts — [PR #1523](https://github.com/ansible/ansible-runner/pull/1523)
 
+
 ---
 
 # ABOUT ME
@@ -57,7 +60,7 @@ I specialize in building cloud-native systems, automating deployment pipelines, 
 ---
 
 <div align="center">
-  
+
 # TECH STACK
 
 ### Languages & Scripting

@@ -1,4 +1,4 @@
-@@ -1,158 +1,158 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0077B5&height=250&section=header&text=Atharva%20Ramawat&fontSize=50&fontColor=ffffff&desc=Automating%20Infrastructure%20%7C%20Building%20AI&descSize=20&descColor=ffffff&animation=twinkling" width="100%" />

@@ -43,7 +43,7 @@
 
 ---
 
-# ABOUT ME
+## ABOUT ME
 
 Hi, I'm **Atharva Ramawat**, a final-year B.Tech Computer Science student at Shri Ramdeobaba College of Engineering and Management (RCOEM), Nagpur.
 

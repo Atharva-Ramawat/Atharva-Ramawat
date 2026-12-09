@@ -141,7 +141,7 @@ An intelligent IDE extension published directly to the marketplace that refactor
 
 <div align="center">
 
-# CONNECT WITH ME
+## CONNECT WITH ME
 
 <a href="https://github.com/Atharva-Ramawat">
   <img src="https://img.shields.io/badge/GitHub-Atharva%20Ramawat-181717?style=for-the-badge&logo=github&logoColor=white"/>

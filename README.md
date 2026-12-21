@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0077B5&height=250&section=header&text=Atharva%20Ramawat&fontSize=50&fontColor=ffffff&desc=Automating%20Infrastructure%20%7C%20Building%20AI&descSize=20&descColor=ffffff&animation=twinkling" width="100%" />
@@ -30,6 +29,8 @@
 1. Deduplicated Terraform variable keys in `mergeVars` while preserving `deployTargetVars` precedence and added unit tests — [PR #7658](https://github.com/pipe-cd/pipecd/pull/7658)
 2. Fixed CI linting regression in `Makefile` to fail-fast on Go module errors (Issue #4566) — [PR #7485](https://github.com/pipe-cd/pipecd/pull/7485)
 3. Enhanced `pipedv1` quickstart docs and plugin registry error handling for `spec.plugins`/`spec.pipeline` — [PR #7509](https://github.com/pipe-cd/pipecd/pull/7509)
+4. Added unit tests for `pipedv1` Terraform plugin `plan`, `apply`, and `rollback` deployment stages — [PR #7662](https://github.com/pipe-cd/pipecd/pull/7662)
+5. Added unit tests for `pipedv1` `planpreview` `builder.buildApp` covering error handling and plugin execution paths — [PR #7665](https://github.com/pipe-cd/pipecd/pull/7665)
 
 ### Red Hat Ansible (community.postgresql)
 
